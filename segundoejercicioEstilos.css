@@ -1,0 +1,47 @@
+div {
+    height: 260px;
+    width: 440px;
+    position: relative;
+}
+
+.uno {
+    margin: 400px;
+    justify-self: center;
+    width: 1000px;
+    height: 600px;
+    border: 1px black solid;
+    z-index: 1;
+    background-color: white;
+}
+
+.dos {
+    background-color: rgb(219, 2, 2);
+    z-index: 2;
+    float: right;
+}
+
+.tres {
+    background-color: rgb(1, 1, 202);
+    z-index: 3;
+}
+
+.cuatro {
+
+    background-color: rgb(219, 2, 2);
+    z-index: 4;
+    float: left;
+    margin-top: 80px;
+}
+
+.cinco {
+    background-color: rgb(1, 1, 202);
+    z-index: 5;
+    float: right;
+    margin-top: 80px;
+}
+
+img {
+    margin-left: 12px;
+    margin-bottom: 15px;
+    height: 105px;
+}
